@@ -28,7 +28,7 @@ The goal is to process the data measured in the crush tests in a **consistent an
 ## 📂 Repository structure
 
 ```
-data-analysis-static-crush/
+DataAnalysisStaticCrushTest/
 ├── crush_test.py      ← analysis script
 ├── [1] AT/            ← test series 1
 ├── [2] UNB/           ← test series 2
@@ -72,14 +72,14 @@ Add the force-displacement curves and photos of the crushed parts here. Save the
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/PortelaRenan/data-analysis-static-crush.git
-cd data-analysis-static-crush
+git clone https://github.com/PortelaRenan/DataAnalysisStaticCrushTest.git
+cd DataAnalysisStaticCrushTest
 ```
 
 **2. Install the dependencies**
 
 ```bash
-pip install numpy pandas matplotlib
+pip install numpy pandas matplotlib scipy
 ```
 
 **3. Run the analysis**
@@ -88,12 +88,12 @@ pip install numpy pandas matplotlib
 python crush_test.py
 ```
 
-<!-- Adjust the dependencies to the imports of crush_test.py and describe the inputs (data files, folder paths) and the outputs (plots, tables) -->
 
 ## 🛠️ Technologies
 
 - **Python**: data processing and analysis
 - **NumPy** and **pandas**: numerical computation and data handling
+- **SciPy**: Welch t-tests between test series
 - **Matplotlib**: plots of the results
 
 ## 📝 Citation
@@ -115,7 +115,6 @@ If you use this code or data in your work, please cite the related publication:
 **Renan Portela**, PhD in Mechanical Engineering (University of Waterloo, Canada) · Master's in Mechanical Engineering (UNICAMP)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renan-miranda-portela)
-[![Email](https://img.shields.io/badge/E--mail-D14836?logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 
 ---
 
